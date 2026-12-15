@@ -105,6 +105,31 @@
       <p class="stack-note"><span class="note-dot"></span> The toolkit evolves as I learn and build new things.</p>
     </section>
 
+    
+    <section class="section wrap" id="project-lab">
+      <div class="section-heading reveal"><p class="eyebrow">03 / UNDER THE HOOD</p><h2>Don't just see the projects.<br><span class="gradient-text">Explore how they work.</span></h2><p class="section-intro">Pick a build and follow the journey from a user's action to a working feature. This is the engineering behind the screenshots.</p></div>
+      <div class="xray-shell reveal">
+        <div class="xray-top"><div><span class="xray-live-dot"></span><span class="xray-kicker">INTERACTIVE PROJECT X-RAY</span></div><span class="xray-hint">SELECT A SYSTEM <i class="fa-solid fa-arrow-down"></i></span></div>
+        <div class="xray-tabs" role="tablist" aria-label="Choose a project to explore">
+          <button class="xray-tab active" type="button" role="tab" aria-selected="true" data-project="habesha"><i class="fa-solid fa-calendar-check"></i><span>Habesha Ceremonies</span></button>
+          <button class="xray-tab" type="button" role="tab" aria-selected="false" data-project="forum"><i class="fa-solid fa-comments"></i><span>AI-Powered Forum</span></button>
+          <button class="xray-tab" type="button" role="tab" aria-selected="false" data-project="chat"><i class="fa-solid fa-wand-magic-sparkles"></i><span>ChatGPT Clone</span></button>
+        </div>
+        <div class="xray-content" aria-live="polite">
+          <div class="xray-info"><span class="xray-label" id="xray-label">DESKTOP APPLICATION · JAVA</span><h3 id="xray-title">From ceremony discovery to a confirmed booking.</h3><p id="xray-description">A role-aware booking journey connects the user interface to application logic and persistent records.</p><div class="xray-challenge"><span>THE ENGINEERING FOCUS</span><p id="xray-challenge">Keeping booking workflows, user roles and stored records consistent.</p></div><div class="xray-stack" id="xray-stack"><span>Java</span><span>Java Swing</span><span>MySQL</span></div></div>
+          <div class="xray-flow" aria-label="Simplified project architecture flow">
+            <div class="xray-flow-node"><span class="xray-node-icon"><i class="fa-solid fa-user"></i></span><div><small>01 · INPUT</small><strong id="xray-node-one">User / Admin</strong><span id="xray-node-one-sub">Chooses an action</span></div></div>
+            <div class="xray-connector"><span></span><small id="xray-edge-one">USER ACTION</small></div>
+            <div class="xray-flow-node"><span class="xray-node-icon"><i class="fa-solid fa-layer-group"></i></span><div><small>02 · APPLICATION</small><strong id="xray-node-two">Swing UI + logic</strong><span id="xray-node-two-sub">Validates the workflow</span></div></div>
+            <div class="xray-connector"><span></span><small id="xray-edge-two">DATA OPERATION</small></div>
+            <div class="xray-flow-node"><span class="xray-node-icon"><i class="fa-solid fa-database"></i></span><div><small>03 · STORAGE</small><strong id="xray-node-three">MySQL database</strong><span id="xray-node-three-sub">Persists records</span></div></div>
+            <div class="xray-return"><i class="fa-solid fa-arrow-rotate-left"></i> RESULT RETURNS TO THE USER</div>
+          </div>
+        </div>
+        <div class="xray-bottom"><span><i class="fa-solid fa-circle-info"></i> Simplified architecture view based on each project's described features.</span><span class="xray-count" id="xray-count">SYSTEM 01 / 03</span></div>
+      </div>
+    </section>
+
     <section class="section wrap" id="projects">
       <div class="section-heading reveal"><p class="eyebrow">03 / SELECTED WORK</p><h2>Things I've <span class="gradient-text">built.</span></h2><p class="section-intro">A selection of projects that reflect what I enjoy solving and creating.</p></div>
       <div class="projects-grid">
