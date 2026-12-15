@@ -525,3 +525,19 @@ body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;op
 @media(prefers-reduced-motion:reduce){
   .empyrean-realm .realm-portal,.empyrean-realm .realm-runes{animation:none}
 }
+
+
+/* Seamless cover integration — remove stark white image edges */
+.empyrean-cover img{
+  object-fit:cover;
+  mix-blend-mode:multiply;
+  filter:brightness(1.16) contrast(1.08) saturate(1.06);
+  border:1px solid rgba(224,184,120,.34);
+  border-radius:4px 7px 7px 4px;
+  background:#100b12;
+}
+.empyrean-cover{
+  background:linear-gradient(145deg,#21121a,#09080d);
+  border-radius:5px 8px 5px 5px;
+}
+[data-theme="light"] .empyrean-cover img{mix-blend-mode:multiply}
