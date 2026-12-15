@@ -527,11 +527,13 @@ body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;op
 }
 
 
-/* Seamless cover integration — soften stark white image edges */
+/* Seamless cover integration — preserve artwork while trimming pale outer margins */
 .empyrean-cover img{
   object-fit:cover;
-  mix-blend-mode:multiply;
-  filter:brightness(1.16) contrast(1.08) saturate(1.06);
+  object-position:center;
+  mix-blend-mode:normal;
+  filter:none;
+  clip-path:inset(1.2% 1.2% round 4px);
   border:1px solid rgba(224,184,120,.34);
   border-radius:4px 7px 7px 4px;
   background:#100b12;
