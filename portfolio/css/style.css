@@ -542,3 +542,52 @@ body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;op
   background:linear-gradient(145deg,#21121a,#09080d);
   border-radius:5px 8px 5px 5px;
 }
+
+
+/* Light-mode Empyrean treatment: warm parchment, readable details, and gold trim */
+[data-theme="light"] .empyrean-realm{
+  background:
+    radial-gradient(ellipse at 50% 78%,rgba(190,139,78,.16),transparent 38%),
+    radial-gradient(ellipse at 50% 32%,rgba(147,111,153,.12),transparent 54%),
+    linear-gradient(180deg,#f7f0e5 0%,#eee2d2 52%,#e7d8c6 100%);
+  border-color:rgba(139,101,57,.34);
+  box-shadow:inset 0 0 0 1px rgba(255,255,255,.72),0 20px 55px rgba(76,53,36,.12);
+}
+[data-theme="light"] .empyrean-realm::before{
+  opacity:.42;
+  background:
+    radial-gradient(1px 1px at 12% 18%,#9d794c 99%,transparent),
+    radial-gradient(1.5px 1.5px at 82% 16%,#b08b5b 99%,transparent),
+    radial-gradient(1px 1px at 70% 39%,#80617f 99%,transparent),
+    radial-gradient(2px 2px at 25% 53%,#b88b72 99%,transparent),
+    radial-gradient(1px 1px at 91% 62%,#9b784d 99%,transparent);
+}
+[data-theme="light"] .realm-portal{
+  border-color:rgba(145,104,57,.42);
+  background:radial-gradient(circle,rgba(190,143,83,.12),rgba(139,91,113,.07) 48%,transparent 69%);
+  box-shadow:0 0 0 12px rgba(145,104,57,.035),0 0 0 28px rgba(145,104,57,.02),0 0 55px rgba(151,111,153,.12),inset 0 0 35px rgba(173,130,76,.09);
+}
+[data-theme="light"] .realm-portal::before,[data-theme="light"] .realm-portal::after{border-color:rgba(145,104,57,.32)}
+[data-theme="light"] .realm-mist{
+  background:linear-gradient(90deg,transparent,rgba(145,111,153,.12),rgba(190,143,83,.12),rgba(145,111,153,.12),transparent);
+}
+[data-theme="light"] .realm-runes{color:rgba(105,76,91,.62);text-shadow:0 0 12px rgba(190,143,83,.25)}
+[data-theme="light"] .realm-label span{color:#60452f;text-shadow:none}
+[data-theme="light"] .realm-label i{color:#766174}
+[data-theme="light"] .realm-label::before{
+  color:#8b6338;border-color:rgba(145,104,57,.5);
+  background:radial-gradient(circle,#fff8e9,#e8d7bf);
+  box-shadow:0 0 18px rgba(145,104,57,.12),inset 0 0 0 3px rgba(145,104,57,.07);
+}
+[data-theme="light"] .empyrean-cover img{
+  background:#f1e4d2;
+  border-color:rgba(145,104,57,.48);
+  box-shadow:0 0 0 1px rgba(145,104,57,.42),0 0 0 4px rgba(255,248,232,.78),0 0 0 6px rgba(145,104,57,.2),8px 14px 24px rgba(76,53,36,.2);
+}
+[data-theme="light"] .empyrean-cover::after{border-color:rgba(145,104,57,.48);box-shadow:inset 0 0 0 2px rgba(255,255,255,.35),0 0 12px rgba(145,104,57,.1)}
+[data-theme="light"] .empyrean-cover figcaption{
+  color:#5b4031;
+  border-color:rgba(145,104,57,.28);
+  background:linear-gradient(90deg,transparent,rgba(255,248,235,.88),transparent);
+  text-shadow:none;
+}
