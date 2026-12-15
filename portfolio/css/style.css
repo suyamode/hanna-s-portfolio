@@ -281,3 +281,96 @@ body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;op
 @media(max-width:720px){.empyrean-covers{gap:8px;padding:35px 9px 28px}.empyrean-cover figcaption{font-size:.48rem;letter-spacing:0}.andarna-art{width:clamp(92px,28%,132px)}}
 @media(max-width:390px){.empyrean-covers{gap:5px;padding-inline:3px}.empyrean-cover figcaption{font-size:.43rem}}
 @media(prefers-reduced-motion:reduce){.empyrean-cover{transition:none}.empyrean-cover:hover{transform:none}}
+
+
+/* The Empyrean: an enchanted, cinematic book display */
+.empyrean-realm{
+  isolation:isolate;min-height:430px;overflow:hidden;
+  background:
+    radial-gradient(ellipse at 50% 72%,rgba(239,174,92,.2),transparent 33%),
+    radial-gradient(ellipse at 50% 32%,rgba(143,91,184,.35),transparent 52%),
+    linear-gradient(180deg,#100d20 0%,#21152e 48%,#120f20 100%);
+}
+.empyrean-realm::before{
+  content:"";position:absolute;inset:0;z-index:0;pointer-events:none;opacity:.8;
+  background:
+    radial-gradient(1px 1px at 12% 18%,#fff4d4 99%,transparent),
+    radial-gradient(1.5px 1.5px at 82% 16%,#f6d9a5 99%,transparent),
+    radial-gradient(1px 1px at 70% 39%,#fff 99%,transparent),
+    radial-gradient(2px 2px at 25% 53%,#e7c4ff 99%,transparent),
+    radial-gradient(1px 1px at 91% 62%,#fff0c5 99%,transparent),
+    radial-gradient(1px 1px at 8% 72%,#fff 99%,transparent),
+    radial-gradient(1.5px 1.5px at 43% 12%,#ffe4b2 99%,transparent);
+}
+.empyrean-realm::after{
+  content:"";position:absolute;z-index:0;left:8%;right:8%;bottom:35px;height:70px;
+  border-radius:50%;background:radial-gradient(ellipse,rgba(239,177,103,.32),rgba(122,78,151,.15) 42%,transparent 72%);
+  filter:blur(12px);pointer-events:none;
+}
+.realm-portal{
+  position:absolute;z-index:0;top:45%;left:50%;width:min(76%,340px);aspect-ratio:1;
+  transform:translate(-50%,-50%);border-radius:50%;
+  border:1px solid rgba(237,199,143,.48);
+  background:radial-gradient(circle,rgba(247,208,151,.13),rgba(147,102,178,.11) 48%,transparent 68%);
+  box-shadow:0 0 0 12px rgba(218,175,126,.035),0 0 0 28px rgba(218,175,126,.025),0 0 65px rgba(193,135,216,.24),inset 0 0 42px rgba(234,190,139,.12);
+  animation:portal-pulse 6s ease-in-out infinite;
+}
+.realm-portal::before,.realm-portal::after{
+  content:"";position:absolute;inset:9%;border:1px dashed rgba(239,207,158,.34);border-radius:50%;
+}
+.realm-portal::after{inset:18%;border-style:solid;opacity:.55;transform:rotate(22deg) scaleX(.72)}
+.realm-mist{
+  position:absolute;z-index:0;inset:auto -15% 7% -15%;height:34%;
+  background:linear-gradient(90deg,transparent,rgba(177,145,196,.18),rgba(238,193,140,.13),rgba(177,145,196,.18),transparent);
+  filter:blur(22px);transform:rotate(-5deg);pointer-events:none;
+}
+.realm-runes{
+  position:absolute;z-index:1;top:18%;left:0;right:0;text-align:center;
+  color:rgba(239,205,157,.5);font:clamp(.62rem,1.2vw,.78rem) 'DM Mono',monospace;letter-spacing:.5em;
+  text-shadow:0 0 14px rgba(236,184,123,.65);animation:rune-drift 8s ease-in-out infinite;
+}
+.realm-label{
+  position:absolute;z-index:2;top:24px;left:0;right:0;display:flex;flex-direction:column;align-items:center;gap:7px;text-align:center;
+}
+.realm-label span{color:#f0d6a7;font: .57rem 'DM Mono',monospace;letter-spacing:.27em;text-shadow:0 0 16px rgba(237,182,120,.5)}
+.realm-label i{color:rgba(221,196,221,.7);font:italic .52rem Georgia,serif;letter-spacing:.14em}
+.empyrean-covers{
+  z-index:2;max-width:530px;padding:92px 22px 67px;gap:clamp(12px,2.4vw,23px);
+  filter:drop-shadow(0 20px 24px rgba(0,0,0,.35));
+}
+.empyrean-cover{transform-origin:50% 100%;filter:drop-shadow(0 0 13px rgba(244,190,117,.12))}
+.empyrean-cover img{
+  border:1px solid rgba(255,225,177,.78);border-radius:3px 7px 7px 3px;
+  box-shadow:10px 17px 26px rgba(0,0,0,.52),-3px 0 0 rgba(255,255,255,.12),inset 4px 0 8px rgba(255,255,255,.16);
+}
+.empyrean-cover::after{
+  content:"";position:absolute;inset:-7px -6px -9px;border:1px solid rgba(238,197,139,.24);
+  border-radius:5px 9px 5px 5px;pointer-events:none;transform:translate(3px,4px);
+}
+.empyrean-cover figcaption{
+  color:#f1dcb9;text-shadow:0 2px 9px #090711;font-size:.56rem;letter-spacing:.09em;
+}
+.cover-fourth{transform:translateY(17px) rotate(-8deg)}
+.cover-iron{z-index:3;transform:translateY(-1px) scale(1.12)}
+.cover-onyx{transform:translateY(17px) rotate(8deg)}
+.empyrean-cover:hover{transform:translateY(-15px) rotate(0) scale(1.1);filter:drop-shadow(0 0 18px rgba(255,207,139,.42))}
+.andarna-art{z-index:4;top:5px;right:4%;width:clamp(112px,29%,166px);filter:drop-shadow(0 0 12px rgba(255,195,105,.48)) drop-shadow(0 10px 18px rgba(0,0,0,.35))}
+[data-theme="light"] .empyrean-realm{
+  background:radial-gradient(ellipse at 50% 72%,rgba(209,143,76,.28),transparent 35%),radial-gradient(ellipse at 50% 32%,rgba(127,87,157,.36),transparent 52%),linear-gradient(180deg,#292039,#40304b 52%,#241c32);
+}
+[data-theme="light"] .realm-label span{color:#f6dfb6}
+[data-theme="light"] .empyrean-cover figcaption{color:#f1dcb9}
+@keyframes portal-pulse{0%,100%{opacity:.78;transform:translate(-50%,-50%) scale(.98)}50%{opacity:1;transform:translate(-50%,-50%) scale(1.025)}}
+@keyframes rune-drift{0%,100%{transform:translateY(0);opacity:.55}50%{transform:translateY(-7px);opacity:.9}}
+@media(max-width:720px){
+  .empyrean-realm{min-height:380px}
+  .realm-label{top:20px}.realm-runes{top:17%;letter-spacing:.22em}
+  .empyrean-covers{padding:88px 14px 60px;gap:9px}
+  .empyrean-cover figcaption{font-size:.47rem;letter-spacing:0}
+  .andarna-art{top:2px;right:2%;width:clamp(96px,27%,130px)}
+}
+@media(max-width:390px){
+  .empyrean-realm{min-height:350px}.empyrean-covers{padding-inline:7px;gap:6px}
+  .realm-label span{font-size:.48rem}.realm-label i{font-size:.46rem}
+}
+@media(prefers-reduced-motion:reduce){.realm-portal,.realm-runes{animation:none}}
