@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 230" role="img" aria-labelledby="title desc">
+<title id="title">Tiny golden feathertail dragon breathing fire</title>
+<desc id="desc">An original, playful golden baby dragon with feather-like wings, a curled tail and a little animated flame.</desc>
+<defs>
+  <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff0b9"/><stop offset=".42" stop-color="#e9b95f"/><stop offset="1" stop-color="#a96d36"/></linearGradient>
+  <linearGradient id="wing" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffe9ad"/><stop offset="1" stop-color="#c88b4d"/></linearGradient>
+  <linearGradient id="fire" x1="1" y1="0" x2="0" y2="0"><stop stop-color="#fff6b0"/><stop offset=".48" stop-color="#ffb43f"/><stop offset="1" stop-color="#f05a35"/></linearGradient>
+  <filter id="glow"><feGaussianBlur stdDeviation="5"/></filter>
+</defs>
+<ellipse cx="211" cy="201" rx="92" ry="10" fill="#130d20" opacity=".16"/>
+<g class="fire-breath">
+  <path d="M100 103Q57 82 14 101Q42 108 7 125Q48 129 19 151Q72 147 106 128Z" fill="#ff8a36" opacity=".5" filter="url(#glow)"/>
+  <path d="M112 108Q70 88 23 105Q48 113 16 126Q53 127 27 145Q74 139 112 126Z" fill="url(#fire)"/>
+  <path d="M105 115Q70 105 43 115Q63 122 40 132Q77 131 105 123Z" fill="#fff1a2"/>
+  <path class="fire-core" d="M103 117Q77 112 61 119Q77 124 58 130Q84 128 103 123Z" fill="#fffce1"/>
+</g>
+<g class="dragon-body">
+  <!-- feathered tail -->
+  <path d="M245 150Q300 166 309 130Q316 107 294 104Q280 103 280 118Q293 116 290 128Q284 145 253 132" fill="none" stroke="url(#gold)" stroke-width="12" stroke-linecap="round"/>
+  <path d="M301 105l16-15-4 20 18-7-13 18 15 4-23 6" fill="#d89b50" stroke="#a96d36" stroke-width="2" stroke-linejoin="round"/>
+  <!-- body -->
+  <path d="M125 134Q132 91 180 83Q235 75 264 116Q281 141 258 163Q231 187 174 174Q132 166 125 134Z" fill="url(#gold)" stroke="#9d6838" stroke-width="3"/>
+  <path d="M151 151Q189 166 237 153Q220 177 174 168Q158 165 151 151Z" fill="#fff0c3" opacity=".8"/>
+  <!-- far wing -->
+  <g class="wing-far" fill="url(#wing)" stroke="#9d6838" stroke-width="2.5" stroke-linejoin="round">
+    <path d="M191 105Q173 53 199 20Q205 48 220 57Q220 30 239 14Q239 47 250 62Q267 43 282 42Q273 77 253 110Z"/>
+    <path d="M198 93Q203 60 199 24M218 98Q228 65 239 19M238 101Q257 72 280 46" fill="none" stroke="#fff0c3" stroke-width="3"/>
+  </g>
+  <!-- neck and head -->
+  <path d="M139 123Q119 101 105 86Q91 71 104 54Q117 38 143 50Q164 60 165 84Q165 105 151 125Z" fill="url(#gold)" stroke="#9d6838" stroke-width="3"/>
+  <path d="M112 57Q91 35 80 43Q91 64 105 70M133 49Q132 24 148 19Q151 42 147 55" fill="#e7b45e" stroke="#9d6838" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M103 76Q80 73 67 88Q86 96 112 91Q128 88 138 80Z" fill="url(#gold)" stroke="#9d6838" stroke-width="3"/>
+  <path d="M76 86l-10 3 10 4" fill="none" stroke="#9d6838" stroke-width="2"/>
+  <ellipse cx="119" cy="66" rx="5.5" ry="7" fill="#49304a"/>
+  <circle cx="121" cy="63" r="1.8" fill="#fff7dc"/>
+  <path d="M91 98Q105 103 119 97" fill="none" stroke="#9d6838" stroke-width="2" stroke-linecap="round"/>
+  <!-- near wing -->
+  <g class="wing-near" fill="url(#wing)" stroke="#9d6838" stroke-width="2.5" stroke-linejoin="round">
+    <path d="M177 118Q159 76 181 47Q190 72 204 78Q203 55 220 40Q221 70 235 84Q250 66 267 67Q257 99 234 126Z"/>
+    <path d="M183 111Q187 82 181 51M204 116Q214 85 220 44M224 120Q243 91 265 71" fill="none" stroke="#fff0c3" stroke-width="3"/>
+  </g>
+  <!-- tiny feet -->
+  <path d="M164 166l-7 17 17 1 8-12M226 165l2 16 17-1 3-12" fill="none" stroke="#9d6838" stroke-width="6" stroke-linecap="round"/>
+  <path d="M157 184l-5 4m21-4 4 4m51-5-4 5m21-5 4 4" stroke="#fff0c3" stroke-width="2" stroke-linecap="round"/>
+  <!-- little golden feather tufts -->
+  <path d="M145 48Q139 30 151 25Q153 40 160 47M154 51Q155 32 170 29Q166 44 164 55" fill="#f7d98e" stroke="#a96d36" stroke-width="2"/>
+</g>
+<g fill="#f3d49a" opacity=".9"><path d="M325 53l4 10 10 4-10 4-4 10-4-10-10-4 10-4z"/><circle cx="42" cy="65" r="3"/><circle cx="55" cy="174" r="2.5"/></g>
+<style>
+  .dragon-body{transform-origin:190px 120px;animation:bob 3.2s ease-in-out infinite}
+  .wing-near{transform-origin:194px 121px;animation:flap 1.1s ease-in-out infinite}
+  .wing-far{transform-origin:214px 108px;animation:flap 1.1s ease-in-out infinite reverse}
+  .fire-breath{transform-origin:108px 125px;animation:breath .75s ease-in-out infinite alternate}
+  .fire-core{animation:core .5s ease-in-out infinite alternate}
+  @keyframes bob{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-3px) rotate(-1deg)}}
+  @keyframes flap{0%,100%{transform:rotate(0) scaleY(1)}50%{transform:rotate(-8deg) scaleY(.92)}}
+  @keyframes breath{from{transform:scale(.94) translateX(0)}to{transform:scale(1.08) translateX(-4px)}}
+  @keyframes core{from{opacity:.7}to{opacity:1}}
+  @media(prefers-reduced-motion:reduce){.dragon-body,.wing-near,.wing-far,.fire-breath,.fire-core{animation:none}}
+</style>
+</svg>
