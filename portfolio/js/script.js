@@ -29,3 +29,30 @@ themeToggle.addEventListener('click',()=>{
   localStorage.setItem('hana-portfolio-theme',next);
   applyTheme(next);
 });
+
+
+/* Interactive project X-ray: switch between simplified system journeys */
+const xrayProjects={
+  habesha:{label:'DESKTOP APPLICATION · JAVA',title:'From ceremony discovery to a confirmed booking.',description:'A role-aware booking journey connects the user interface to application logic and persistent records.',challenge:'Keeping booking workflows, user roles and stored records consistent.',stack:['Java','Java Swing','MySQL'],nodes:['User / Admin','Swing UI + logic','MySQL database'],subs:['Chooses an action','Validates the workflow','Persists records'],edges:['USER ACTION','DATA OPERATION']},
+  forum:{label:'FULL-STACK Q&A · AI FEATURES',title:'From a question to a useful, searchable answer.',description:'A web experience connects a question or document request to backend services, data storage and AI-assisted features.',challenge:'Bringing question workflows, document retrieval and AI features into one coherent experience.',stack:['React','Node.js','Express','MySQL','AI / RAG'],nodes:['Student / Learner','React + API services','Database + AI services'],subs:['Asks or searches','Routes and processes request','Stores and retrieves context'],edges:['HTTP REQUEST','QUERY / RETRIEVAL']},
+  chat:{label:'FULL-STACK CHAT · GENERATIVE AI',title:'From a prompt to a conversation that remembers.',description:'A chat interface sends prompts to backend services, receives generated responses and keeps conversation history available.',challenge:'Connecting prompt handling, generated responses and persistent conversation history.',stack:['React','Vite','Express','TiDB','Gemini API'],nodes:['Person + prompt','React + Express','Gemini + TiDB'],subs:['Writes a message','Handles the conversation','Generates reply + stores history'],edges:['API REQUEST','AI + DATABASE']}
+};
+const xrayTabs=document.querySelectorAll('.xray-tab');
+function showXrayProject(key){
+  const project=xrayProjects[key];if(!project)return;
+  document.getElementById('xray-label').textContent=project.label;
+  document.getElementById('xray-title').textContent=project.title;
+  document.getElementById('xray-description').textContent=project.description;
+  document.getElementById('xray-challenge').textContent=project.challenge;
+  document.getElementById('xray-stack').innerHTML=project.stack.map(item=>'<span>'+item+'</span>').join('');
+  ['one','two','three'].forEach((part,index)=>{
+    document.getElementById('xray-node-'+part).textContent=project.nodes[index];
+    document.getElementById('xray-node-'+part+'-sub').textContent=project.subs[index];
+  });
+  document.getElementById('xray-edge-one').textContent=project.edges[0];
+  document.getElementById('xray-edge-two').textContent=project.edges[1];
+  document.getElementById('xray-count').textContent='SYSTEM 0'+(Object.keys(xrayProjects).indexOf(key)+1)+' / 03';
+  xrayTabs.forEach(tab=>{const active=tab.dataset.project===key;tab.classList.toggle('active',active);tab.setAttribute('aria-selected',String(active))});
+  document.querySelector('.xray-flow').querySelectorAll('.xray-flow-node').forEach(node=>{node.style.animation='none';void node.offsetWidth;node.style.animation=''});
+}
+xrayTabs.forEach(tab=>tab.addEventListener('click',()=>showXrayProject(tab.dataset.project)));
