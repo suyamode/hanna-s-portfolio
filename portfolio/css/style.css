@@ -591,3 +591,42 @@ body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;op
   background:linear-gradient(90deg,transparent,rgba(255,248,235,.88),transparent);
   text-shadow:none;
 }
+
+
+/* Single-artwork Empyrean showcase — one seamless illustration, both themes */
+.empyrean-realm{
+  display:grid;
+  place-items:center;
+  min-height:0;
+  padding:clamp(12px,2.4vw,24px);
+  overflow:hidden;
+  isolation:isolate;
+}
+.empyrean-single-artwork{
+  position:relative;
+  z-index:1;
+  display:block;
+  width:100%;
+  height:auto;
+  max-height:620px;
+  object-fit:contain;
+  border:0;
+  border-radius:12px;
+  outline:0;
+  box-shadow:0 18px 42px rgba(0,0,0,.24);
+  /* Softly dissolve the image perimeter into the surrounding realm. */
+  -webkit-mask-image:linear-gradient(to right,transparent 0%,#000 3.5%,#000 96.5%,transparent 100%),linear-gradient(to bottom,transparent 0%,#000 3%,#000 97%,transparent 100%);
+  -webkit-mask-composite:source-in;
+  mask-image:linear-gradient(to right,transparent 0%,#000 3.5%,#000 96.5%,transparent 100%),linear-gradient(to bottom,transparent 0%,#000 3%,#000 97%,transparent 100%);
+  mask-composite:intersect;
+}
+[data-theme="light"] .empyrean-single-artwork{
+  box-shadow:0 16px 38px rgba(75,53,36,.16);
+}
+@media(max-width:720px){
+  .empyrean-realm{padding:8px;min-height:0}
+  .empyrean-single-artwork{border-radius:8px}
+}
+@media(prefers-reduced-motion:reduce){
+  .empyrean-single-artwork{transition:none}
+}
