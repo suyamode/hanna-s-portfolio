@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 620" role="img" aria-labelledby="title desc">
+<title id="title">The Empyrean trilogy fantasy book illustration</title>
+<desc id="desc">Three ornate fantasy books titled Fourth Wing, Iron Flame and Onyx Storm, with a dragon, moon, stars and purple roses.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#30213f"/><stop offset=".55" stop-color="#171323"/><stop offset="1" stop-color="#0c1020"/></linearGradient>
+ <linearGradient id="gold" x2="1" y2="1"><stop stop-color="#f5dba7"/><stop offset=".5" stop-color="#b88650"/><stop offset="1" stop-color="#f2d39a"/></linearGradient>
+ <linearGradient id="book1" x2="0" y2="1"><stop stop-color="#46304f"/><stop offset="1" stop-color="#171421"/></linearGradient>
+ <linearGradient id="book2" x2="0" y2="1"><stop stop-color="#493b55"/><stop offset="1" stop-color="#171724"/></linearGradient>
+ <linearGradient id="book3" x2="0" y2="1"><stop stop-color="#30344d"/><stop offset="1" stop-color="#101421"/></linearGradient>
+ <radialGradient id="moon"><stop stop-color="#f4d9c4" stop-opacity=".45"/><stop offset="1" stop-color="#b58cbe" stop-opacity="0"/></radialGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="13"/></filter>
+ <filter id="shadow"><feGaussianBlur stdDeviation="12"/></filter>
+</defs>
+<rect width="760" height="620" rx="28" fill="url(#bg)"/>
+<circle cx="565" cy="125" r="130" fill="url(#moon)"/>
+<circle cx="565" cy="125" r="70" fill="none" stroke="#e9cda0" stroke-opacity=".35"/>
+<g fill="#f2d6a5"><circle cx="90" cy="90" r="3"/><circle cx="180" cy="48" r="2"/><circle cx="350" cy="82" r="2.5"/><circle cx="684" cy="245" r="3"/><circle cx="625" cy="40" r="2"/><circle cx="430" cy="190" r="2"/></g>
+<g stroke="#d8b7e8" stroke-opacity=".6" fill="none"><path d="M80 155l8 16 16 8-16 8-8 16-8-16-16-8 16-8z"/><path d="M680 65l6 12 12 6-12 6-6 12-6-12-12-6 12-6z"/></g>
+<path d="M0 470Q110 420 220 475T450 462T760 450V620H0Z" fill="#100e1a"/>
+<ellipse cx="386" cy="548" rx="315" ry="35" fill="#000" opacity=".55" filter="url(#shadow)"/>
+<!-- dragon silhouette -->
+<g transform="translate(435 70)" fill="#0a0c17" stroke="#c7a4d8" stroke-opacity=".7" stroke-width="2">
+ <path d="M130 160Q65 92 0 30Q86 45 146 103Q170 53 246 10Q230 93 198 143Q248 124 300 143Q246 172 201 178Q174 215 130 224Q143 191 130 160Z"/>
+ <path d="M133 156Q105 125 82 90Q135 103 159 135Q177 102 218 86Q209 129 181 154Q206 162 227 187Q180 188 155 178Q138 204 108 210Q120 180 133 156Z" fill="#30223e"/>
+ <path d="M123 167Q86 170 72 201Q105 198 131 185Q143 222 174 239Q168 205 155 180Q177 173 189 153Q157 154 140 163Z"/>
+ <path d="M181 147l35-19 28 6-20 15-31 4z"/>
+ <path d="M220 134l16-18 7 20M212 143l-8-20"/>
+ <circle cx="220" cy="142" r="3" fill="#e7c78f" stroke="none"/>
+</g>
+<!-- ornate book stack -->
+<g stroke="#d6b47d" stroke-width="2">
+ <g transform="translate(74 394)"><path d="M8 25Q180 0 586 24L614 72Q312 103 28 88Z" fill="#080b15" stroke="none"/><path d="M0 0Q230-28 570-2L590 52Q290 78 18 58Z" fill="url(#book3)"/><path d="M18 7Q260-12 558 3L572 45Q294 63 25 48Z" fill="none" stroke-opacity=".65"/><path d="M42 15Q280-4 540 12" fill="none" stroke-opacity=".4"/><path d="M35 45Q295 60 555 40" fill="none" stroke-opacity=".4"/><text x="294" y="34" text-anchor="middle" fill="#f0d4a0" stroke="none" font-family="Georgia,serif" font-size="29" letter-spacing="3">ONYX STORM</text><path d="M24 18l13 15-13 14M560 12l-13 16 13 15" fill="none"/></g>
+ <g transform="translate(88 306)"><path d="M0 0Q230-26 550-2L572 52Q300 78 18 58Z" fill="url(#book2)"/><path d="M18 7Q260-12 538 3L554 45Q294 63 25 48Z" fill="none" stroke-opacity=".65"/><path d="M40 15Q280-4 520 12" fill="none" stroke-opacity=".4"/><text x="290" y="35" text-anchor="middle" fill="#f1d7aa" stroke="none" font-family="Georgia,serif" font-size="29" letter-spacing="3">IRON FLAME</text><path d="M22 16l15 16-15 15M540 12l-14 16 14 15" fill="none"/></g>
+ <g transform="translate(102 218)"><path d="M0 0Q220-25 530-2L550 52Q300 77 18 58Z" fill="url(#book1)"/><path d="M18 7Q260-12 516 3L532 45Q294 63 25 48Z" fill="none" stroke-opacity=".65"/><path d="M38 15Q260-4 500 12" fill="none" stroke-opacity=".4"/><text x="276" y="35" text-anchor="middle" fill="#f3d7a8" stroke="none" font-family="Georgia,serif" font-size="30" letter-spacing="3">FOURTH WING</text><path d="M22 16l15 16-15 15M520 12l-14 16 14 15" fill="none"/></g>
+</g>
+<!-- gold spine ornaments -->
+<g fill="none" stroke="url(#gold)" stroke-width="2"><path d="M366 225q-18-16-36 0 18 16 36 0 18-16 36 0-18 16-36 0z"/><path d="M370 315q-18-16-36 0 18 16 36 0 18-16 36 0-18 16-36 0z"/><path d="M380 404q-18-16-36 0 18 16 36 0 18-16-36 0z"/></g>
+<!-- rose details -->
+<g fill="#765078" stroke="#d0a5bd" stroke-width="1.5"><circle cx="82" cy="250" r="20"/><circle cx="72" cy="240" r="12"/><circle cx="91" cy="240" r="12"/><circle cx="82" cy="260" r="12"/><circle cx="665" cy="390" r="19"/><circle cx="655" cy="380" r="11"/><circle cx="675" cy="380" r="11"/><circle cx="665" cy="400" r="11"/></g>
+<g fill="url(#gold)"><path d="M85 280l-20 35 25-12 20 12-12-35z"/><path d="M665 420l-18 32 22-11 20 11-12-32z"/></g>
+<g fill="#f2d5a1" font-family="Georgia,serif" text-anchor="middle"><text x="380" y="500" font-size="18" letter-spacing="6">THE EMPYREAN SERIES</text><text x="380" y="529" font-size="12" letter-spacing="3" opacity=".75">A LITTLE MAGIC BETWEEN THE PAGES</text></g>
+<path d="M170 480H590" stroke="#c6a16e" stroke-opacity=".45"/>
+</svg>
