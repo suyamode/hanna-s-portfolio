@@ -110,3 +110,63 @@ body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;op
 @media(max-width:900px){.hero-copy::before{left:-13px}.tech i{width:48px;height:48px}}
 @media(max-width:680px){.hero-copy::before{left:-10px;height:82px}.hero{overflow:hidden}.hero-visual{perspective:none}.section-heading::after{margin-top:17px}.nav-links>a:not(.nav-cta){padding:3px 0}.nav-links>a:not(.nav-cta)::after{display:none}.tech i{width:46px;height:46px}.footer{border-top:1px solid var(--line)}}
 @media(prefers-reduced-motion:reduce){.button-primary::after{display:none}.nav-links>a:not(.nav-cta)::after{transition:none}}
+
+
+/* Interactive project X-ray lab */
+#project-lab{padding-top:40px}
+.xray-shell{position:relative;overflow:hidden;border:1px solid rgba(155,140,255,.28);border-radius:26px;background:linear-gradient(145deg,rgba(20,28,43,.96),rgba(12,17,29,.98));box-shadow:0 28px 85px rgba(0,0,0,.22),inset 0 1px 0 rgba(255,255,255,.055)}
+.xray-shell::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.24;background-image:radial-gradient(rgba(155,140,255,.5) .7px,transparent .7px);background-size:19px 19px;mask-image:linear-gradient(120deg,black,transparent 70%)}
+.xray-top,.xray-bottom{position:relative;display:flex;align-items:center;justify-content:space-between;gap:14px;padding:19px 25px;color:#8997ae;font: .61rem 'DM Mono',monospace;letter-spacing:.12em}
+.xray-top{border-bottom:1px solid rgba(157,177,211,.12)}
+.xray-top>div{display:flex;align-items:center;gap:10px;color:#c5c9e8}
+.xray-live-dot{width:7px;height:7px;border-radius:50%;background:#8ee3bc;box-shadow:0 0 13px #8ee3bc;animation:pulse 2s infinite}
+.xray-hint{color:#78869d}
+.xray-tabs{position:relative;display:flex;gap:9px;padding:18px 25px;border-bottom:1px solid rgba(157,177,211,.12);overflow-x:auto}
+.xray-tab{display:inline-flex;align-items:center;gap:9px;flex:0 0 auto;padding:11px 15px;border:1px solid rgba(157,177,211,.16);border-radius:11px;background:rgba(255,255,255,.025);color:#9aa6bb;font-size:.75rem;font-weight:800;cursor:pointer;transition:all .25s}
+.xray-tab i{color:#9b8cff}
+.xray-tab:hover{border-color:#9b8cff77;color:#f4f6fb;transform:translateY(-2px)}
+.xray-tab.active{border-color:#9b8cff88;background:linear-gradient(120deg,#9b8cff22,#65d9ed0c);color:#f4f6fb;box-shadow:0 8px 24px #8d7aff13}
+.xray-content{position:relative;display:grid;grid-template-columns:.9fr 1.1fr;gap:42px;padding:34px 34px 30px}
+.xray-info{align-self:center}
+.xray-label{font: .61rem 'DM Mono',monospace;letter-spacing:.13em;color:#65d9ed}
+.xray-info h3{font-size:clamp(1.35rem,2.6vw,2rem);line-height:1.25;letter-spacing:-.045em;margin:13px 0}
+.xray-info>p{color:#9aa6bb;font-size:.84rem;line-height:1.85;margin:0}
+.xray-challenge{margin-top:24px;padding:15px 17px;border-left:2px solid #9b8cff;background:linear-gradient(90deg,#9b8cff12,transparent);border-radius:0 10px 10px 0}
+.xray-challenge span{font: .58rem 'DM Mono',monospace;letter-spacing:.12em;color:#b5aaff}
+.xray-challenge p{margin:6px 0 0;color:#c2ccdc;font-size:.78rem;line-height:1.7}
+.xray-stack{display:flex;flex-wrap:wrap;gap:7px;margin-top:19px}
+.xray-stack span{padding:6px 9px;border:1px solid rgba(157,177,211,.16);border-radius:7px;color:#c4cce0;background:rgba(255,255,255,.035);font: .61rem 'DM Mono',monospace}
+.xray-flow{position:relative;display:flex;flex-direction:column;justify-content:center;padding:22px 24px;border:1px solid rgba(157,177,211,.13);border-radius:18px;background:rgba(5,9,17,.3)}
+.xray-flow-node{display:flex;align-items:center;gap:14px;padding:14px 16px;border:1px solid rgba(157,177,211,.16);border-radius:12px;background:linear-gradient(110deg,rgba(155,140,255,.09),rgba(255,255,255,.025));animation:xrayEnter .45s both}
+.xray-flow-node:nth-of-type(3){animation-delay:.1s}.xray-flow-node:nth-of-type(5){animation-delay:.2s}
+.xray-node-icon{display:grid;place-items:center;flex:0 0 39px;height:39px;border-radius:11px;background:#9b8cff19;color:#b7aaff;font-size:1rem}
+.xray-flow-node div{display:flex;flex-direction:column;gap:2px}
+.xray-flow-node small{font: .55rem 'DM Mono',monospace;letter-spacing:.1em;color:#65d9ed}
+.xray-flow-node strong{font-size:.82rem;color:#edf0f8}
+.xray-flow-node div>span{font-size:.68rem;color:#8997ae}
+.xray-connector{height:29px;display:flex;align-items:center;gap:10px;padding-left:34px;color:#8290a7;font: .52rem 'DM Mono',monospace;letter-spacing:.1em}
+.xray-connector>span{position:relative;width:2px;height:100%;background:linear-gradient(#9b8cff,#65d9ed);overflow:hidden}
+.xray-connector>span::after{content:"";position:absolute;left:-2px;top:-8px;width:6px;height:8px;border-radius:5px;background:#d2caff;box-shadow:0 0 10px #9b8cff;animation:xrayData 1.8s linear infinite}
+.xray-return{margin-top:17px;text-align:center;color:#8f9bb0;font: .55rem 'DM Mono',monospace;letter-spacing:.1em}
+.xray-return i{color:#8ee3bc;margin-right:6px}
+.xray-bottom{border-top:1px solid rgba(157,177,211,.12);font-size:.56rem;letter-spacing:.04em}
+.xray-bottom>span:first-child{display:flex;align-items:center;gap:8px}
+.xray-bottom i{color:#65d9ed}
+.xray-count{color:#b5aaff;white-space:nowrap}
+@keyframes xrayData{to{transform:translateY(39px)}}@keyframes xrayEnter{from{opacity:0;transform:translateY(9px)}to{opacity:1;transform:translateY(0)}}
+[data-theme="light"] .xray-shell{background:linear-gradient(145deg,#fbf5e9,#e9dfd0);border-color:rgba(117,101,201,.28);box-shadow:0 25px 65px rgba(75,58,40,.09),inset 0 1px 0 #fff9}
+[data-theme="light"] .xray-top,[data-theme="light"] .xray-tabs,[data-theme="light"] .xray-bottom{border-color:rgba(83,67,53,.13)}
+[data-theme="light"] .xray-top>div{color:#514c69}
+[data-theme="light"] .xray-hint,[data-theme="light"] .xray-bottom{color:#777486}
+[data-theme="light"] .xray-tab{background:#fff8ed;color:#686779;border-color:rgba(83,67,53,.15)}
+[data-theme="light"] .xray-tab:hover,[data-theme="light"] .xray-tab.active{color:#302d42;border-color:#7565c988;background:linear-gradient(120deg,#7565c91c,#287d9110)}
+[data-theme="light"] .xray-info>p{color:#686779}
+[data-theme="light"] .xray-challenge{background:linear-gradient(90deg,#7565c912,transparent)}
+[data-theme="light"] .xray-challenge p{color:#4e4b60}
+[data-theme="light"] .xray-stack span{background:#fff8ed;color:#555267;border-color:rgba(83,67,53,.14)}
+[data-theme="light"] .xray-flow{background:#e4dacb;border-color:rgba(83,67,53,.13)}
+[data-theme="light"] .xray-flow-node{background:linear-gradient(110deg,#7565c912,#fff8ed);border-color:rgba(83,67,53,.14)}
+[data-theme="light"] .xray-flow-node strong{color:#302d42}
+[data-theme="light"] .xray-flow-node div>span,[data-theme="light"] .xray-connector,[data-theme="light"] .xray-return{color:#686779}
+@media(max-width:760px){.xray-content{grid-template-columns:1fr;gap:25px;padding:25px 20px}.xray-flow{padding:17px}.xray-top,.xray-bottom{padding:16px 18px}.xray-tabs{padding:14px 18px}.xray-hint{display:none}}
+@media(prefers-reduced-motion:reduce){.xray-flow-node{animation:none}.xray-connector>span::after{animation:none;display:none}}
