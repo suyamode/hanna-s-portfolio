@@ -9,3 +9,23 @@ navLinks.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>{
 const revealObserver=new IntersectionObserver(entries=>{entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');revealObserver.unobserve(entry.target)}})},{threshold:.12,rootMargin:'0px 0px -35px 0px'});
 document.querySelectorAll('.reveal').forEach(el=>revealObserver.observe(el));
 document.querySelectorAll('a[target="_blank"]').forEach(link=>link.setAttribute('rel','noopener noreferrer'));
+/* Persistent light/dark theme control */
+const themeToggle=document.querySelector('.theme-toggle');
+const themeIcon=themeToggle.querySelector('i');
+const themeLabel=themeToggle.querySelector('span');
+const savedTheme=localStorage.getItem('hana-portfolio-theme');
+function applyTheme(theme){
+  document.documentElement.dataset.theme=theme;
+  const light=theme==='light';
+  themeToggle.setAttribute('aria-pressed',String(light));
+  themeToggle.setAttribute('aria-label',light?'Switch to dark theme':'Switch to light theme');
+  themeIcon.className=light?'fa-solid fa-moon':'fa-solid fa-sun';
+  themeLabel.textContent=light?'Dark mode':'Light mode';
+  document.querySelector('meta[name="theme-color"]').setAttribute('content',light?'#f2efe8':'#090b12');
+}
+applyTheme(savedTheme==='light'?'light':'dark');
+themeToggle.addEventListener('click',()=>{
+  const next=document.documentElement.dataset.theme==='light'?'dark':'light';
+  localStorage.setItem('hana-portfolio-theme',next);
+  applyTheme(next);
+});
