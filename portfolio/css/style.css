@@ -382,7 +382,8 @@ body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;op
 .empyrean-cover img{
   position:relative;z-index:0;
   image-rendering:auto;
-  backface-visibility:hidden;
+  object-fit:contain;
+  background:linear-gradient(145deg,#21182b,#100d18);
   outline:1px solid rgba(255,239,204,.52);
   outline-offset:3px;
   box-shadow:
