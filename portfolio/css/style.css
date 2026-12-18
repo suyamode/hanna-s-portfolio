@@ -630,3 +630,68 @@ body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;op
 @media(prefers-reduced-motion:reduce){
   .empyrean-single-artwork{transition:none}
 }
+
+/* Education & learning journey */
+.education-section{position:relative}
+.education-timeline{position:relative;max-width:900px;margin:52px auto 0;padding:0 0 8px 38px}
+.education-timeline::before{content:"";position:absolute;left:14px;top:20px;bottom:42px;width:2px;border-radius:9px;background:linear-gradient(180deg,var(--violet),var(--cyan) 58%,rgba(101,217,237,.18));box-shadow:0 0 18px rgba(155,140,255,.22)}
+.education-entry{position:relative;margin:0 0 30px;padding-left:34px}
+.education-marker{position:absolute;z-index:2;left:-38px;top:30px;width:44px;height:44px;display:grid;place-items:center;border:1px solid rgba(155,140,255,.58);border-radius:15px;background:linear-gradient(145deg,#24203d,#151c2b);color:#c3b8ff;box-shadow:0 0 0 7px var(--bg),0 0 28px rgba(155,140,255,.22);font-size:1rem}
+.education-marker-complete{border-color:rgba(101,217,237,.5);color:var(--cyan);background:linear-gradient(145deg,#18313a,#151c2b);box-shadow:0 0 0 7px var(--bg),0 0 28px rgba(101,217,237,.18)}
+.education-card{position:relative;overflow:hidden;padding:27px 30px 25px;border:1px solid var(--line);border-radius:20px;background:linear-gradient(135deg,rgba(20,28,43,.94),rgba(13,18,29,.96));box-shadow:0 18px 50px rgba(0,0,0,.13);transition:transform .35s var(--ease),border-color .35s,box-shadow .35s}
+.education-card::before{content:"";position:absolute;inset:0 auto 0 0;width:3px;background:linear-gradient(180deg,var(--violet),var(--cyan));opacity:.85}
+.education-card::after{content:"";position:absolute;width:210px;height:210px;right:-110px;top:-130px;border-radius:50%;background:radial-gradient(circle,rgba(155,140,255,.14),transparent 68%);pointer-events:none}
+.education-card:hover{transform:translateY(-5px);border-color:rgba(155,140,255,.42);box-shadow:0 24px 58px rgba(0,0,0,.2),0 0 32px rgba(155,140,255,.07)}
+.education-card-top{position:relative;z-index:1;display:flex;align-items:center;justify-content:space-between;gap:14px;margin-bottom:19px}
+.education-kind,.education-status,.education-duration{font-family:'DM Mono',monospace;font-size:.63rem;letter-spacing:.13em}
+.education-kind{display:inline-flex;align-items:center;gap:9px;color:var(--soft)}
+.education-kind i{color:var(--violet)}
+.education-status{display:inline-flex;align-items:center;gap:8px;padding:7px 10px;border:1px solid rgba(142,227,188,.2);border-radius:99px;color:#9de7c4;font-size:.57rem;white-space:nowrap}
+.education-status>span{width:6px;height:6px;border-radius:50%;background:#8ee3bc;box-shadow:0 0 10px #8ee3bc}
+.status-complete{color:#8fe0ee;border-color:rgba(101,217,237,.2)}
+.status-complete i{font-size:.62rem}
+.education-main{position:relative;z-index:1;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.education-duration{margin:0 0 9px;color:var(--cyan);font-size:.62rem}
+.education-duration span{padding:0 5px;color:var(--muted)}
+.education-main h3{margin:0;color:var(--text);font-size:clamp(1.35rem,2.8vw,1.8rem);line-height:1.25;letter-spacing:-.045em}
+.education-qualification{margin:7px 0 0;color:var(--soft);font-size:.92rem;font-weight:700}
+.education-year-mark{flex:0 0 auto;display:grid;place-items:center;width:64px;height:64px;border:1px solid rgba(155,140,255,.25);border-radius:18px;background:rgba(155,140,255,.08);color:#b8adff;font:700 1rem 'DM Mono',monospace;letter-spacing:-.06em}
+.evangadi-mark{border-color:rgba(101,217,237,.22);background:rgba(101,217,237,.07);color:var(--cyan);font-size:1.8rem}
+.education-description{position:relative;z-index:1;max-width:690px;margin:19px 0 17px;color:var(--muted);font-size:.9rem;line-height:1.85}
+.education-tags{position:relative;z-index:1;display:flex;flex-wrap:wrap;gap:8px}
+.education-tags span{padding:6px 10px;border:1px solid var(--line);border-radius:8px;background:rgba(255,255,255,.025);color:var(--soft);font-size:.68rem;font-weight:700}
+[data-theme="light"] .education-timeline::before{background:linear-gradient(180deg,#9582d8,#5aaec0 58%,rgba(90,174,192,.2));box-shadow:0 0 16px rgba(120,103,170,.16)}
+[data-theme="light"] .education-marker{background:linear-gradient(145deg,#f0e9ff,#fffaf2);color:#7562b7;border-color:rgba(117,98,183,.3);box-shadow:0 0 0 7px var(--bg),0 0 22px rgba(117,98,183,.13)}
+[data-theme="light"] .education-marker-complete{background:linear-gradient(145deg,#e2f5f3,#fffaf2);color:#438f9e;border-color:rgba(67,143,158,.3);box-shadow:0 0 0 7px var(--bg),0 0 22px rgba(67,143,158,.12)}
+[data-theme="light"] .education-card{background:linear-gradient(135deg,rgba(255,253,248,.98),rgba(246,240,230,.96));border-color:rgba(119,101,78,.17);box-shadow:0 16px 42px rgba(91,72,49,.07)}
+[data-theme="light"] .education-card:hover{border-color:rgba(117,98,183,.34);box-shadow:0 20px 48px rgba(91,72,49,.11),0 0 26px rgba(117,98,183,.07)}
+[data-theme="light"] .education-kind{color:#786c5f}
+[data-theme="light"] .education-kind i{color:#806db9}
+[data-theme="light"] .education-status{color:#39785d;border-color:rgba(57,120,93,.2)}
+[data-theme="light"] .status-complete{color:#367e8b;border-color:rgba(54,126,139,.2)}
+[data-theme="light"] .education-qualification{color:#695d51}
+[data-theme="light"] .education-year-mark{background:rgba(128,109,185,.08);color:#7764b1;border-color:rgba(128,109,185,.2)}
+[data-theme="light"] .evangadi-mark{background:rgba(54,126,139,.08);color:#367e8b;border-color:rgba(54,126,139,.2)}
+[data-theme="light"] .education-tags span{background:rgba(125,103,72,.035);color:#75685a;border-color:rgba(125,103,72,.15)}
+@media(max-width:720px){
+  .education-timeline{margin-top:38px;padding-left:24px}
+  .education-timeline::before{left:9px}
+  .education-entry{padding-left:25px;margin-bottom:22px}
+  .education-marker{left:-24px;top:25px;width:38px;height:38px;border-radius:13px;font-size:.88rem;box-shadow:0 0 0 6px var(--bg),0 0 20px rgba(155,140,255,.17)}
+  .education-marker-complete{box-shadow:0 0 0 6px var(--bg),0 0 20px rgba(101,217,237,.14)}
+  .education-card{padding:22px 19px 21px;border-radius:16px}
+  .education-card-top{align-items:flex-start;flex-direction:column;gap:10px;margin-bottom:16px}
+  .education-year-mark{width:49px;height:49px;border-radius:14px}
+  .education-description{font-size:.84rem}
+}
+@media(max-width:420px){
+  .education-timeline{padding-left:17px}
+  .education-entry{padding-left:21px}
+  .education-marker{left:-17px;width:34px;height:34px;border-radius:11px}
+  .education-card{padding:19px 15px}
+  .education-year-mark{width:42px;height:42px;font-size:.8rem}
+  .evangadi-mark{font-size:1.45rem}
+  .education-main{gap:10px}
+  .education-qualification{font-size:.82rem}
+}
+@media(prefers-reduced-motion:reduce){.education-card{transition:none}.education-card:hover{transform:none}}
