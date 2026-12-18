@@ -2,8 +2,6 @@
 
 A personal portfolio showcasing my work, technical interests, learning journey, and the things I enjoy beyond coding.
 
-🌐 **Live portfolio:** [Open the website](https://suyamode.github.io/hanna-s-portfolio/)
-
 > The website source lives in the `portfolio/` directory.
 
 ## About
